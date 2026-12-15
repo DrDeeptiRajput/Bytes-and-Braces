@@ -111,6 +111,13 @@ p {
     align-items: center;
 }
 
+.hero-image img {
+    width: 380px;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
 .image-placeholder {
     width: 380px;
     height: 480px;
