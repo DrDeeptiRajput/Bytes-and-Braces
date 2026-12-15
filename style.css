@@ -117,6 +117,7 @@ p {
     height: 480px;
     object-fit: cover;
     border-radius: 8px;
+    object-position: center top;
 }
 
 .image-placeholder {
