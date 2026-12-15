@@ -51,7 +51,8 @@ nav a:hover {
 }
 
 .main-section > div {
-    width: 50%;
+    flex: 1;
+    min-width: 0;
 }
 
 .main-section > div:first-child {
