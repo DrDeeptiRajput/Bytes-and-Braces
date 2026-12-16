@@ -25,6 +25,11 @@ header h2 {
     font-size: 26px;
     letter-spacing: -0.5px;
 }
+header h2 a {
+    color: #F4F1EC;
+    text-decoration: none;
+}
+
 
 nav {
     display: flex;
