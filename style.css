@@ -345,3 +345,28 @@ footer p {
     }
 
 }
+
+/* Mobile landscape adjustment */
+@media (max-width: 768px) and (orientation: landscape) {
+
+    .main-section {
+        flex-direction: row;
+        gap: 20px;
+        padding: 30px 5%;
+    }
+
+    .main-section > div:first-child {
+        width: 50%;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 240px;
+        height: 300px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+}
