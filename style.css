@@ -326,3 +326,22 @@ footer p {
     }
 
 }
+
+/* Mobile intro section */
+@media (max-width: 768px) {
+
+    .intro-section {
+        padding: 50px 7% 30px;
+    }
+
+    .intro-section h2 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .intro-section p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+}
