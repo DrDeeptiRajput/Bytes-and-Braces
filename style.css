@@ -313,17 +313,30 @@ footer p {
         line-height: 1.6;
     }
 
-    footer {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 30px;
-    }
-
-    .footer-links {
-        flex-wrap: wrap;
-        gap: 20px;
-    }
+    
+footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px 8%;
+    gap: 22px;
 }
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.footer-links > div {
+    gap: 6px;
+}
+
+.footer-links > div:last-child {
+    align-items: flex-end;
+    text-align: right;
+}
+
 
 /* MOBILE LANDSCAPE */
 
