@@ -25,11 +25,11 @@ header h2 {
     font-size: 26px;
     letter-spacing: -0.5px;
 }
+
 header h2 a {
     color: #1F3154;
     text-decoration: none;
 }
-
 
 nav {
     display: flex;
@@ -313,30 +313,29 @@ footer p {
         line-height: 1.6;
     }
 
-    
-footer {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 30px 8%;
-    gap: 22px;
-}
+    footer {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 8%;
+        gap: 22px;
+    }
 
-.footer-links {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    width: 100%;
-}
+    .footer-links {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        width: 100%;
+    }
 
-.footer-links > div {
-    gap: 6px;
-}
+    .footer-links > div {
+        gap: 6px;
+    }
 
-.footer-links > div:last-child {
-    align-items: flex-end;
-    text-align: right;
+    .footer-links > div:last-child {
+        align-items: flex-end;
+        text-align: right;
+    }
 }
-
 
 /* MOBILE LANDSCAPE */
 
@@ -365,9 +364,10 @@ footer {
     }
 
     .main-section > div {
-        width: auto;
+        width: 100%;
         flex: initial;
         min-width: 0;
+        padding: 0;
     }
 
     .main-section > div:first-child {
@@ -396,9 +396,35 @@ footer {
     }
 
     .hero-image img {
+        display: block;
         width: 100%;
         max-width: 240px;
         height: 260px;
+    }
+
+    /* KEEP CONSULTATION FORM INSIDE ITS COLUMN */
+
+    .main-section form {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .main-section form p {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .main-section form input,
+    .main-section form textarea {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        padding: 10px;
+    }
+
+    .main-section form button {
+        max-width: 100%;
     }
 
     .feature-strip {
