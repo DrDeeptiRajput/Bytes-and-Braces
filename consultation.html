@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -47,7 +48,8 @@
 
         <h3>WhatsApp</h3>
         <p>
-            <a href="https://wa.me/919910190091" target="_blank">
+            <a href="https://wa.me/919910190091"
+               target="_blank" rel="noopener noreferrer">
                 Chat with us on WhatsApp
             </a>
         </p>
@@ -56,31 +58,49 @@
     <div>
         <h2>Request a consultation</h2>
 
-        <form>
+        <form id="consultation-form">
+
             <p>
                 <label for="name">Your name</label><br>
                 <input type="text" id="name" name="name"
-                placeholder="Enter your name">
+                       placeholder="Enter your name"
+                       autocomplete="name" required>
             </p>
 
             <p>
                 <label for="phone">Phone number</label><br>
                 <input type="tel" id="phone" name="phone"
-                placeholder="Enter your phone number">
+                       placeholder="Enter your phone number"
+                       autocomplete="tel" required>
+            </p>
+
+            <p>
+                <label for="age">Patient's age</label><br>
+                <input type="number" id="age" name="age"
+                       placeholder="Enter patient's age"
+                       min="1" max="120" required>
             </p>
 
             <p>
                 <label for="message">How can we help you?</label><br>
                 <textarea id="message" name="message"
-                rows="4" placeholder="Tell us a little about your enquiry"></textarea>
+                          rows="4"
+                          placeholder="Tell us a little about your enquiry"
+                          required></textarea>
             </p>
 
-            <button type="button">Submit enquiry</button>
+            <button type="submit">Submit enquiry</button>
+
+            <p style="font-size:13px; margin-top:15px;">
+                Your enquiry will open in WhatsApp for you to review
+                and send. Please avoid sharing sensitive medical
+                information in this form.
+            </p>
+
         </form>
     </div>
 
 </main>
-
 
 <footer>
     <div class="footer-address">
@@ -94,7 +114,8 @@
     <div class="footer-links">
         <div>
             <strong>Directions</strong>
-            <a href="https://www.google.com/maps/search/?api=1&query=Bytes+And+Braces+Dental+%26+Orthodontic+Clinic&query_place_id=ChIJE85hsG4DDTkRB7ClUo7vPno" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.google.com/maps/search/?api=1&query=Bytes+And+Braces+Dental+%26+Orthodontic+Clinic&query_place_id=ChIJE85hsG4DDTkRB7ClUo7vPno"
+               target="_blank" rel="noopener noreferrer">
                 View on Google Maps
             </a>
         </div>
@@ -106,6 +127,33 @@
     </div>
 </footer>
 
+<script>
+document.getElementById("consultation-form").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const age = document.getElementById("age").value;
+    const message = document.getElementById("message").value.trim();
+
+    const whatsappMessage =
+        "Hello Bytes & Braces,\n\n" +
+        "I would like to request a consultation.\n\n" +
+        "Name: " + name + "\n" +
+        "Phone: " + phone + "\n" +
+        "Patient's age: " + age + "\n" +
+        "Enquiry: " + message;
+
+    const whatsappURL =
+        "https://wa.me/919910190091?text=" +
+        encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, "_blank");
+
+});
+</script>
 
 </body>
 </html>
+
