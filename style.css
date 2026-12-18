@@ -434,6 +434,7 @@ footer p {
 
 
 
+/
 /* ABOUT PAGE LAYOUT */
 
 .about-page {
@@ -445,7 +446,7 @@ footer p {
 
 .about-content {
     width: 100%;
-    max-width: 1000px;
+    max-width: 1150px;
     margin: 0 auto;
 }
 
@@ -463,7 +464,7 @@ footer p {
 }
 
 .about-page p {
-    max-width: 900px;
+    max-width: none;
     font-size: 17px;
     line-height: 1.75;
     margin: 0 0 22px;
@@ -474,14 +475,14 @@ footer p {
     display: flex;
     flex-direction: row;
     align-items: flex-start;
-    gap: 35px;
+    gap: 30px;
     margin-top: 25px;
 }
 
 .founder-photo {
     display: block;
-    width: 240px;
-    height: 300px;
+    width: 190px;
+    height: 240px;
     object-fit: cover;
     object-position: center 20%;
     border-radius: 8px;
@@ -562,11 +563,10 @@ footer p {
         display: block;
         min-height: auto;
         padding: 30px 6%;
-        text-align: left;
     }
 
     .about-content {
-        max-width: 1000px;
+        max-width: 100%;
     }
 
     .about-page h1 {
@@ -583,19 +583,27 @@ footer p {
     }
 
     .founder-profile {
-        flex-direction: row;
-        align-items: flex-start;
-        gap: 25px;
+        display: block;
+        margin-top: 20px;
     }
 
     .founder-photo {
+        float: left;
         width: 180px;
         height: 225px;
+        margin: 0 25px 15px 0;
     }
 
     .founder-details {
-        flex: 1;
-        min-width: 0;
+        display: contents;
+    }
+
+    .founder-details h3 {
+        font-size: 22px;
+    }
+
+    .about-page .about-closing {
+        margin-top: 30px;
     }
 }
 
