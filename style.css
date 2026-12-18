@@ -431,3 +431,171 @@ footer p {
         margin-top: -20px;
     }
 }
+
+
+
+/* ABOUT PAGE LAYOUT */
+
+.about-page {
+    display: block;
+    min-height: auto;
+    padding: 70px 8%;
+    text-align: left;
+}
+
+.about-content {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about-page h1 {
+    font-size: 48px;
+    line-height: 1.15;
+    margin-bottom: 30px;
+}
+
+.about-page h2 {
+    font-size: 29px;
+    line-height: 1.25;
+    margin-top: 42px;
+    margin-bottom: 20px;
+}
+
+.about-page p {
+    max-width: 900px;
+    font-size: 17px;
+    line-height: 1.75;
+    margin: 0 0 22px;
+    text-align: left;
+}
+
+.founder-profile {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 35px;
+    margin-top: 25px;
+}
+
+.founder-photo {
+    display: block;
+    width: 240px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.founder-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.founder-details h3 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.founder-details p {
+    max-width: none;
+}
+
+.about-page .about-closing {
+    margin-top: 38px;
+}
+
+/* ABOUT PAGE - MOBILE PORTRAIT */
+
+@media (max-width: 768px) and (orientation: portrait) {
+
+    .about-page {
+        display: block;
+        padding: 45px 7%;
+        min-height: auto;
+    }
+
+    .about-page h1 {
+        font-size: 38px;
+        margin-bottom: 25px;
+    }
+
+    .about-page h2 {
+        font-size: 25px;
+        margin-top: 32px;
+        margin-bottom: 16px;
+    }
+
+    .about-page p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .founder-profile {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+
+    .founder-photo {
+        width: 220px;
+        height: 275px;
+        margin: 0 auto;
+    }
+
+    .founder-details {
+        width: 100%;
+        text-align: left;
+    }
+
+    .founder-details h3 {
+        font-size: 25px;
+    }
+}
+
+/* ABOUT PAGE - MOBILE LANDSCAPE */
+
+@media (orientation: landscape) and (max-height: 500px) {
+
+    .about-page {
+        display: block;
+        min-height: auto;
+        padding: 30px 6%;
+        text-align: left;
+    }
+
+    .about-content {
+        max-width: 1000px;
+    }
+
+    .about-page h1 {
+        font-size: 36px;
+    }
+
+    .about-page h2 {
+        font-size: 25px;
+    }
+
+    .about-page p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .founder-profile {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .founder-photo {
+        width: 180px;
+        height: 225px;
+    }
+
+    .founder-details {
+        flex: 1;
+        min-width: 0;
+    }
+}
+
