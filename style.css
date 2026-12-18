@@ -583,9 +583,22 @@ footer p {
     }
 
     .founder-profile {
-        display: block;
-        margin-top: 20px;
-    }
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.founder-photo {
+    float: none;
+}
+
+.founder-details {
+    display: block;
+    flex: 1;
+    min-width: 0;
+}
 
     .founder-photo {
         float: left;
@@ -603,7 +616,7 @@ footer p {
     }
 
     .about-page .about-closing {
-        margin-top: 30px;
-    }
+    clear: both;
+    margin-top: 30px;
 }
-
+}
